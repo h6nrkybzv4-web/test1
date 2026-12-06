@@ -1,6 +1,6 @@
 # Deer
 
-A minimal one-page website showing a deer logo.
+A minimal one-page website showing a deer logo and a name.
 
 ## Files
 - `index.html` – the page
