@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Deer</title>
+  <link rel="icon" href="logo.svg" type="image/svg+xml">
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #dde5dc;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root { --bg: #14241d; }
+    }
+    * { box-sizing: border-box; }
+    html, body { height: 100%; margin: 0; }
+    body {
+      display: grid;
+      place-items: center;
+      background: var(--bg);
+    }
+    img {
+      width: min(60vmin, 360px);
+      height: auto;
+      display: block;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <img src="logo.svg" alt="Deer logo">
+  </main>
+</body>
+</html>

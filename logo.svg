@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="22 2 156 168" role="img" aria-label="Deer logo">
+  <title>Deer logo</title>
+  <style>
+    .mark { fill: #17332a; stroke: #17332a; }
+    .eye  { fill: #dde5dc; stroke: none; }
+    @media (prefers-color-scheme: dark) {
+      .mark { fill: #dde5dc; stroke: #dde5dc; }
+      .eye  { fill: #14241d; }
+    }
+  </style>
+  <g class="mark" stroke-linecap="round" stroke-linejoin="round">
+    <!-- antlers -->
+    <g fill="none" stroke-width="5">
+      <path d="M90 72 C84 58 70 52 62 38 C57 29 56 20 58 10"/>
+      <path d="M81 58 C73 58 66 54 58 56"/>
+      <path d="M72 47 C64 44 58 40 52 32"/>
+      <path d="M64 38 C58 37 52 35 47 29"/>
+      <path d="M110 72 C116 58 130 52 138 38 C143 29 144 20 142 10"/>
+      <path d="M119 58 C127 58 134 54 142 56"/>
+      <path d="M128 47 C136 44 142 40 148 32"/>
+      <path d="M136 38 C142 37 148 35 153 29"/>
+    </g>
+    <!-- ears -->
+    <path stroke-width="2" d="M77 86 C63 75 47 72 33 79 C42 96 60 106 77 101 Z"/>
+    <path stroke-width="2" d="M123 86 C137 75 153 72 167 79 C158 96 140 106 123 101 Z"/>
+    <!-- head -->
+    <path stroke-width="2" d="M100 70 C117 70 129 83 129 100 C129 117 117 134 111 150 Q100 162 89 150 C83 134 71 117 71 100 C71 83 83 70 100 70 Z"/>
+  </g>
+  <!-- eyes -->
+  <ellipse class="eye" cx="86" cy="100" rx="4" ry="5.5"/>
+  <ellipse class="eye" cx="114" cy="100" rx="4" ry="5.5"/>
+</svg>
